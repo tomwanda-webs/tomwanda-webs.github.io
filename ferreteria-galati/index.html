@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ferretería Galati · propuesta</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#1b1b1b,#f3f3f3);--m:#d2462f;--m2:#8f2516;--a:#f2c230;--soft:light-dark(#f6f2ea,#1f1c18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Archivo', system-ui, sans-serif;overflow-x:clip}
+a{color:inherit}
+.demo{background:#fff3c4;color:#3a2e00;font-size:14px;padding:8px 16px;text-align:center;border-bottom:1px solid #e5d48a}
+.band{padding-block:clamp(28px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+nav{background:var(--m2);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
+nav b{font-family:'Archivo', system-ui, sans-serif;font-stretch:118%;font-weight:800;font-size:21px}
+nav .links{display:flex;gap:18px;font-size:15px;flex-wrap:wrap}nav .links a{text-decoration:none}
+@media(max-width:640px){nav .links{display:none}}
+.hero{background:var(--m);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.kind{font-weight:700;color:var(--a);margin:0 0 8px}
+h1,h2{font-family:'Archivo', system-ui, sans-serif;font-stretch:118%;font-weight:800;line-height:1.05;margin:0 0 16px}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}
+.hero p.sub{font-size:18px;max-width:34em;margin:0 0 24px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.wa{background:#25d366;color:#08301a}.ghost{border:2px solid currentColor;background:transparent;color:inherit}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.art svg{width:100%;height:auto;display:block}
+.stars{margin-top:20px;font-size:15px}.stars span{color:var(--a);font-size:20px;letter-spacing:2px;margin-right:8px}
+.badge{background:var(--a);color:#111}
+.badge .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px}
+.badge b{font-family:'Archivo', system-ui, sans-serif;font-stretch:118%;font-weight:800;font-size:clamp(52px,9vw,96px);line-height:1}
+.badge span{font-size:20px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--soft);border-radius:18px;padding:22px}.card h3{margin:0 0 6px;font-size:19px}.card p{margin:0;opacity:.85}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.steps li{background:var(--soft);border-radius:18px;padding:22px;display:flex;gap:14px;align-items:flex-start}
+.steps b{flex:none;width:44px;height:44px;border-radius:50%;background:var(--m);color:#fff;display:grid;place-items:center;font-size:20px}
+.note{font-size:15px;opacity:.8;margin-top:14px}
+.order{background:var(--soft)}
+.order .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:760px){.order .wrap{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:8px;background:var(--bg);padding:22px;border-radius:18px}
+label{font-weight:700;font-size:15px;margin-top:6px}
+input,select{font:inherit;font-size:16px;min-height:46px;padding:10px 12px;border-radius:12px;border:2px solid color-mix(in srgb,var(--ink) 20%,transparent);background:var(--bg);color:var(--ink)}
+#preview{font-size:15px;background:var(--soft);border-radius:12px;padding:12px;margin:8px 0;white-space:pre-wrap}
+.promo{background:var(--m2);color:#fff}
+.promo .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+.promo p{font-family:'Archivo', system-ui, sans-serif;font-stretch:118%;font-weight:800;font-size:clamp(22px,3vw,30px);line-height:1.15;margin:0;max-width:28em}
+.promo small{display:block;font-family:'Archivo', system-ui, sans-serif;font-weight:400;font-size:14px;opacity:.9;margin-top:6px;text-transform:none}
+.promo .btn{background:var(--a);color:#111}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.hours div{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:2px solid var(--soft);font-size:18px}
+.place{background:var(--soft);border-radius:18px;padding:24px}.place p{margin:0 0 14px}.place .btn{background:var(--m);color:#fff}
+footer{background:var(--m2);color:#fff;font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+.float{position:fixed;right:16px;bottom:16px;z-index:9;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+</style></head><body>
+<div class="demo">Propuesta de página armada por Tomás para Ferretería Galati. No es la página oficial del local: es un ejemplo para que vean cómo quedaría.</div>
+<nav><div class="wrap"><b>Ferretería Galati</b><div class="links"><a href="#servicios">Qué encontrás</a><a href="#pedido">Consultá si lo tienen</a><a href="#horarios">Horarios</a></div></div></nav>
+<header class="hero band"><div class="wrap">
+<div><p class="kind">Ferretería y cerrajería en Béccar</p><h1>Desde 1948 en Béccar: lo que necesitás para la casa, y alguien que te explica cómo usarlo</h1><p class="sub">Pinturas, sanitarios, cerrajería y herramientas eléctricas en Julián Navarro 199. Atienden los dueños.</p>
+<div class="btns"><a class="btn wa" href="#pedido"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Consultá si lo tienen</a><a class="btn ghost" href="#horarios">Horarios y dirección</a></div>
+<div class="stars"><span aria-hidden="true">★★★★★</span><b>4,8</b> en Google · 349 opiniones</div></div>
+<div class="art"><svg viewBox="0 0 420 320" role="img" aria-label="Pared de herramientas con martillo, llave, pincel y lata de pintura">
+<rect x="20" y="20" width="380" height="240" rx="18" fill="#c9a36a"/><g fill="#a8814c"><circle cx="50" cy="45" r="4"/><circle cx="50" cy="85" r="4"/><circle cx="50" cy="125" r="4"/><circle cx="50" cy="165" r="4"/><circle cx="50" cy="205" r="4"/><circle cx="50" cy="245" r="4"/><circle cx="90" cy="45" r="4"/><circle cx="90" cy="85" r="4"/><circle cx="90" cy="125" r="4"/><circle cx="90" cy="165" r="4"/><circle cx="90" cy="205" r="4"/><circle cx="90" cy="245" r="4"/><circle cx="130" cy="45" r="4"/><circle cx="130" cy="85" r="4"/><circle cx="130" cy="125" r="4"/><circle cx="130" cy="165" r="4"/><circle cx="130" cy="205" r="4"/><circle cx="130" cy="245" r="4"/><circle cx="170" cy="45" r="4"/><circle cx="170" cy="85" r="4"/><circle cx="170" cy="125" r="4"/><circle cx="170" cy="165" r="4"/><circle cx="170" cy="205" r="4"/><circle cx="170" cy="245" r="4"/><circle cx="210" cy="45" r="4"/><circle cx="210" cy="85" r="4"/><circle cx="210" cy="125" r="4"/><circle cx="210" cy="165" r="4"/><circle cx="210" cy="205" r="4"/><circle cx="210" cy="245" r="4"/><circle cx="250" cy="45" r="4"/><circle cx="250" cy="85" r="4"/><circle cx="250" cy="125" r="4"/><circle cx="250" cy="165" r="4"/><circle cx="250" cy="205" r="4"/><circle cx="250" cy="245" r="4"/><circle cx="290" cy="45" r="4"/><circle cx="290" cy="85" r="4"/><circle cx="290" cy="125" r="4"/><circle cx="290" cy="165" r="4"/><circle cx="290" cy="205" r="4"/><circle cx="290" cy="245" r="4"/><circle cx="330" cy="45" r="4"/><circle cx="330" cy="85" r="4"/><circle cx="330" cy="125" r="4"/><circle cx="330" cy="165" r="4"/><circle cx="330" cy="205" r="4"/><circle cx="330" cy="245" r="4"/><circle cx="370" cy="45" r="4"/><circle cx="370" cy="85" r="4"/><circle cx="370" cy="125" r="4"/><circle cx="370" cy="165" r="4"/><circle cx="370" cy="205" r="4"/><circle cx="370" cy="245" r="4"/></g>
+<g transform="rotate(-18 120 120)"><rect x="112" y="70" width="16" height="150" rx="6" fill="#7a4b22"/><rect x="80" y="56" width="80" height="32" rx="8" fill="#3d4148"/><rect x="80" y="56" width="80" height="10" rx="5" fill="#5b6068"/></g>
+<g transform="rotate(20 250 130)"><rect x="243" y="70" width="16" height="140" rx="7" fill="#9aa3ad"/><circle cx="251" cy="64" r="26" fill="#9aa3ad"/><circle cx="251" cy="54" r="12" fill="#c9a36a"/><rect x="240" y="38" width="22" height="18" fill="#c9a36a"/></g>
+<g transform="rotate(8 330 110)"><rect x="322" y="40" width="14" height="80" rx="6" fill="#d2462f"/><rect x="316" y="118" width="26" height="14" fill="#9aa3ad"/><path d="M314 132h30l-4 40h-22z" fill="#f2e5c8"/></g>
+<ellipse cx="210" cy="300" rx="170" ry="12" fill="#000" opacity=".18"/>
+<rect x="150" y="200" width="120" height="96" rx="10" fill="#d2462f"/><ellipse cx="210" cy="200" rx="60" ry="14" fill="#e86a4f"/><ellipse cx="210" cy="200" rx="48" ry="9" fill="#a32e1c"/>
+<rect x="166" y="228" width="88" height="40" rx="6" fill="#fff"/><text x="210" y="255" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="18" fill="#a32e1c">desde 1948</text>
+<path d="M180 198c4 16 2 34 8 40s8-12 6-24" fill="#a32e1c"/>
+</svg></div>
+</div></header>
+<section class="badge band"><div class="wrap"><b>1948</b><span>Más de 75 años en el mismo barrio</span></div></section>
+<section class="band" id="servicios"><div class="wrap"><h2>Qué encontrás</h2><div class="grid"><div class="card"><h3>Pinturas</h3><p>Látex, esmaltes y todo para pintar.</p></div><div class="card"><h3>Sanitarios</h3><p>Caños, conexiones y repuestos para el baño y la cocina.</p></div><div class="card"><h3>Cerrajería</h3><p>Copias de llaves, cerraduras y arreglos.</p></div><div class="card"><h3>Herramientas eléctricas</h3><p>Para el que arregla en casa y para el que trabaja.</p></div></div><p class="note">Atención de los dueños y retiro en el local o envío.</p></div></section>
+<section class="order band" id="pedido"><div class="wrap">
+<div><h2>Consultá si lo tienen</h2><p>Escribí lo que buscás y te lo mandamos armado por WhatsApp.</p><p class="note">El botón abre WhatsApp con el mensaje ya escrito, listo para mandar.</p></div>
+<form id="f"><label for="q">¿Qué necesitás?</label><input id="q" type="text" placeholder="Ej: cerradura para puerta de entrada"><label for="entrega">¿Cómo lo querés?</label><select id="entrega"><option>Lo retiro</option><option>Envío a domicilio</option></select><div id="preview" aria-live="polite"></div><a id="send" class="btn wa" href="https://wa.me/5491139568633?text=Hola%21%20Vi%20la%20p%C3%A1gina%20y%20quer%C3%ADa%20consultar%3A"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Mandar por WhatsApp</a></form>
+</div></section>
+<section class="promo band"><div class="wrap"><p>Consultá por la web y te reservamos el producto hasta el día siguiente.<small>Promo de ejemplo: el local elige el beneficio y lo cambiamos cuando quiera.</small></p><a class="btn" href="#pedido">Quiero la promo</a></div></section>
+<section class="band" id="horarios"><div class="wrap two">
+<div class="hours"><h2>Horarios</h2><div><span>Lunes a viernes</span><b>9 a 13 y 15:30 a 19</b></div><div><span>Sábado</span><b>9 a 13</b></div><div><span>Domingo</span><b>10 a 12:30</b></div><p class="note">Medios de pago: Crédito, débito y pago con el celular.</p></div>
+<div class="place"><h2>Dónde estamos</h2><p>Julián Navarro 199, Béccar, San Isidro</p><p>WhatsApp: 11 3956-8633</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ferreter%C3%ADa%20Galati%2C%20Juli%C3%A1n%20Navarro%20199%2C%20B%C3%A9ccar%2C%20San%20Isidro&amp;query_place_id=ChIJrzTX-N-vvJUR5WMhybMS1-I">Abrir en Google Maps</a></div>
+</div></section>
+<footer class="band"><div class="wrap"><div><b>Ferretería Galati</b> · Julián Navarro 199, Béccar, San Isidro</div><div>Página de muestra · datos de la ficha pública de Google Maps (diciembre 2026)</div></div></footer>
+<a class="btn wa float" href="https://wa.me/5491139568633?text=Hola%21%20Vi%20la%20p%C3%A1gina%20y%20quer%C3%ADa%20consultar%3A" aria-label="Escribir por WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+<script>{
+const tpl="Hola Galati! Vi la p\u00e1gina. Busco: {q}. {entrega}.",ids=["q", "entrega"],base="https://wa.me/5491139568633";
+const pv=document.getElementById('preview'),a=document.getElementById('send');
+function upd(){let m=tpl;for(const i of ids){const v=document.getElementById(i).value.trim()||'...';m=m.replace('{'+i+'}',v)}pv.textContent=m;a.href=base+'?text='+encodeURIComponent(m)}
+document.getElementById('f').addEventListener('input',upd);document.getElementById('f').addEventListener('change',upd);
+document.getElementById('f').addEventListener('submit',e=>e.preventDefault());upd();
+}</script>
+</body></html>
